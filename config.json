@@ -1,0 +1,17 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "node",
+  "upstream": {
+    "repository": "peter-evans/find-comment",
+    "synced_tag": "v4.0.0",
+    "synced_commit": "b30e6a3c0ed37e7c023ccd3f1db5c6c0b0c23aad",
+    "archived": false
+  },
+  "build": {
+    "package_manager": "npm@11.19.1",
+    "node_version": "24",
+    "script": "build"
+  }
+}
